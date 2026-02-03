@@ -1,0 +1,1001 @@
+Order ID,Date,Time,Pizza Name,Category,Size,Quantity,Unit Price,Total Price
+1,2023-04-13,19:07,Veggie Supreme,Veggie,S,3,14,42
+2,2023-05-02,13:10,Veggie Supreme,Veggie,L,2,21,42
+3,2023-11-05,20:29,Meat Lovers,Supreme,M,1,20,20
+4,2023-06-10,12:43,Margherita,Classic,S,3,12,36
+5,2023-02-28,14:27,Hawaiian,Classic,L,2,19,38
+6,2023-06-24,20:54,Hawaiian,Classic,S,3,13,39
+7,2023-11-03,17:38,Pepperoni,Classic,S,2,14,28
+8,2023-08-30,12:52,Pepperoni,Classic,L,3,20,60
+9,2023-09-21,12:16,Hawaiian,Classic,M,2,16,32
+10,2023-02-23,22:28,Pepperoni,Classic,M,2,17,34
+11,2023-07-21,22:30,Meat Lovers,Supreme,L,1,25,25
+12,2023-07-09,14:44,Pepperoni,Classic,L,1,20,20
+13,2023-10-07,14:59,Hawaiian,Classic,S,1,13,13
+14,2023-06-06,17:24,Margherita,Classic,S,3,12,36
+15,2023-05-19,14:34,BBQ Chicken,Chicken,S,3,15,45
+16,2023-09-18,18:40,Hawaiian,Classic,L,1,19,19
+17,2023-11-24,17:47,Meat Lovers,Supreme,S,3,16,48
+18,2023-06-21,19:34,Margherita,Classic,L,1,18,18
+19,2023-05-11,18:54,Meat Lovers,Supreme,L,3,25,75
+20,2023-07-26,18:59,Veggie Supreme,Veggie,L,3,21,63
+21,2023-12-18,20:31,Hawaiian,Classic,M,1,16,16
+22,2023-08-19,19:28,Hawaiian,Classic,S,3,13,39
+23,2023-07-06,20:01,Pepperoni,Classic,S,2,14,28
+24,2023-05-14,20:43,Hawaiian,Classic,M,2,16,32
+25,2023-11-27,13:27,Margherita,Classic,L,2,18,36
+26,2023-08-13,13:56,Hawaiian,Classic,S,1,13,13
+27,2023-09-16,14:26,Margherita,Classic,M,1,15,15
+28,2023-08-13,14:23,BBQ Chicken,Chicken,M,1,18,18
+29,2023-06-29,11:57,Hawaiian,Classic,M,3,16,48
+30,2023-04-23,14:16,BBQ Chicken,Chicken,S,2,15,30
+31,2023-05-10,21:31,Margherita,Classic,S,3,12,36
+32,2023-05-06,14:25,Meat Lovers,Supreme,L,3,25,75
+33,2023-07-22,11:37,Veggie Supreme,Veggie,M,2,17,34
+34,2023-08-28,17:59,BBQ Chicken,Chicken,M,1,18,18
+35,2023-09-16,19:35,BBQ Chicken,Chicken,M,3,18,54
+36,2023-05-27,13:51,Margherita,Classic,S,3,12,36
+37,2023-12-04,19:27,Margherita,Classic,S,2,12,24
+38,2023-05-31,18:34,Hawaiian,Classic,M,1,16,16
+39,2023-03-01,11:47,Meat Lovers,Supreme,S,1,16,16
+40,2023-06-09,17:40,BBQ Chicken,Chicken,L,3,22,66
+41,2023-06-01,17:23,Hawaiian,Classic,L,1,19,19
+42,2023-04-14,19:47,Meat Lovers,Supreme,S,3,16,48
+43,2023-06-02,14:45,Pepperoni,Classic,M,2,17,34
+44,2023-06-12,17:35,Margherita,Classic,S,2,12,24
+45,2023-10-04,14:07,BBQ Chicken,Chicken,S,1,15,15
+46,2023-06-25,13:21,Meat Lovers,Supreme,M,2,20,40
+47,2023-02-07,19:53,BBQ Chicken,Chicken,L,2,22,44
+48,2023-10-04,20:46,Margherita,Classic,S,1,12,12
+49,2023-10-31,13:48,Margherita,Classic,M,1,15,15
+50,2023-02-15,19:59,Margherita,Classic,S,1,12,12
+51,2023-10-29,19:59,Margherita,Classic,L,1,18,18
+52,2023-06-10,14:17,Margherita,Classic,M,3,15,45
+53,2023-02-23,22:23,Pepperoni,Classic,L,2,20,40
+54,2023-05-31,13:41,Pepperoni,Classic,M,1,17,17
+55,2023-04-14,19:53,Veggie Supreme,Veggie,M,3,17,51
+56,2023-01-26,17:23,Veggie Supreme,Veggie,M,3,17,51
+57,2023-11-09,20:00,Meat Lovers,Supreme,M,3,20,60
+58,2023-05-23,12:31,Meat Lovers,Supreme,L,1,25,25
+59,2023-07-05,21:21,Pepperoni,Classic,M,2,17,34
+60,2023-11-01,12:14,Meat Lovers,Supreme,L,1,25,25
+61,2023-09-21,20:43,Veggie Supreme,Veggie,L,2,21,42
+62,2023-12-31,12:46,BBQ Chicken,Chicken,L,1,22,22
+63,2023-05-04,19:16,BBQ Chicken,Chicken,M,3,18,54
+64,2023-12-12,11:22,Margherita,Classic,S,1,12,12
+65,2023-02-27,18:31,Meat Lovers,Supreme,M,1,20,20
+66,2023-08-25,14:38,Veggie Supreme,Veggie,M,1,17,17
+67,2023-09-04,12:15,BBQ Chicken,Chicken,S,2,15,30
+68,2023-07-04,14:04,Margherita,Classic,M,2,15,30
+69,2023-07-23,12:47,Veggie Supreme,Veggie,L,1,21,21
+70,2023-09-11,18:09,Meat Lovers,Supreme,S,2,16,32
+71,2023-06-29,12:18,Pepperoni,Classic,S,1,14,14
+72,2023-01-04,18:48,Hawaiian,Classic,L,2,19,38
+73,2023-06-12,17:50,BBQ Chicken,Chicken,S,3,15,45
+74,2023-03-06,18:42,Hawaiian,Classic,S,1,13,13
+75,2023-01-12,12:50,Pepperoni,Classic,L,3,20,60
+76,2023-12-03,21:25,Pepperoni,Classic,M,2,17,34
+77,2023-04-25,14:57,Veggie Supreme,Veggie,M,1,17,17
+78,2023-03-16,20:24,Veggie Supreme,Veggie,S,1,14,14
+79,2023-06-13,11:23,BBQ Chicken,Chicken,S,3,15,45
+80,2023-02-05,13:31,Meat Lovers,Supreme,S,1,16,16
+81,2023-07-02,17:34,Margherita,Classic,M,1,15,15
+82,2023-03-03,17:21,Veggie Supreme,Veggie,L,3,21,63
+83,2023-06-26,11:40,BBQ Chicken,Chicken,S,3,15,45
+84,2023-10-11,20:18,Pepperoni,Classic,L,1,20,20
+85,2023-03-10,11:51,BBQ Chicken,Chicken,S,1,15,15
+86,2023-05-31,21:52,Pepperoni,Classic,M,3,17,51
+87,2023-08-11,13:22,Veggie Supreme,Veggie,L,3,21,63
+88,2023-05-26,17:09,Pepperoni,Classic,S,1,14,14
+89,2023-08-18,11:39,Pepperoni,Classic,S,2,14,28
+90,2023-10-10,21:28,Veggie Supreme,Veggie,M,3,17,51
+91,2023-05-16,11:21,Hawaiian,Classic,S,3,13,39
+92,2023-11-23,20:35,Meat Lovers,Supreme,L,3,25,75
+93,2023-12-30,19:09,Pepperoni,Classic,L,3,20,60
+94,2023-05-06,21:49,Hawaiian,Classic,M,2,16,32
+95,2023-05-28,11:40,Margherita,Classic,L,1,18,18
+96,2023-12-14,20:48,Margherita,Classic,S,2,12,24
+97,2023-04-27,20:44,Veggie Supreme,Veggie,S,3,14,42
+98,2023-05-29,11:10,Hawaiian,Classic,S,3,13,39
+99,2023-05-27,18:46,Margherita,Classic,S,2,12,24
+100,2023-05-23,21:53,Meat Lovers,Supreme,L,3,25,75
+101,2023-01-12,22:11,Hawaiian,Classic,S,2,13,26
+102,2023-12-14,18:59,Pepperoni,Classic,S,1,14,14
+103,2023-08-16,22:16,Margherita,Classic,S,1,12,12
+104,2023-07-31,21:12,Meat Lovers,Supreme,L,1,25,25
+105,2023-03-23,21:46,Margherita,Classic,M,2,15,30
+106,2023-11-08,19:44,Veggie Supreme,Veggie,L,1,21,21
+107,2023-03-06,17:10,Veggie Supreme,Veggie,M,3,17,51
+108,2023-08-05,19:48,Veggie Supreme,Veggie,S,2,14,28
+109,2023-04-15,17:20,Meat Lovers,Supreme,S,1,16,16
+110,2023-12-17,19:52,Veggie Supreme,Veggie,S,1,14,14
+111,2023-07-21,17:20,Meat Lovers,Supreme,S,2,16,32
+112,2023-01-01,21:03,Meat Lovers,Supreme,S,1,16,16
+113,2023-10-15,13:07,Pepperoni,Classic,M,2,17,34
+114,2023-04-28,18:11,Margherita,Classic,M,1,15,15
+115,2023-08-10,17:47,Veggie Supreme,Veggie,S,2,14,28
+116,2023-03-07,22:59,Pepperoni,Classic,M,2,17,34
+117,2023-04-08,19:50,Pepperoni,Classic,S,2,14,28
+118,2023-12-01,13:41,BBQ Chicken,Chicken,S,1,15,15
+119,2023-10-12,14:16,Pepperoni,Classic,S,1,14,14
+120,2023-02-03,18:12,Meat Lovers,Supreme,L,3,25,75
+121,2023-08-28,13:56,BBQ Chicken,Chicken,M,1,18,18
+122,2023-07-14,19:28,Pepperoni,Classic,S,2,14,28
+123,2023-02-20,11:17,Hawaiian,Classic,M,1,16,16
+124,2023-01-22,11:04,Margherita,Classic,M,2,15,30
+125,2023-02-03,12:44,BBQ Chicken,Chicken,S,2,15,30
+126,2023-09-06,22:46,Meat Lovers,Supreme,L,3,25,75
+127,2023-02-17,12:35,Margherita,Classic,S,3,12,36
+128,2023-09-10,22:13,Pepperoni,Classic,L,2,20,40
+129,2023-08-04,18:13,BBQ Chicken,Chicken,L,3,22,66
+130,2023-01-03,22:42,Hawaiian,Classic,S,2,13,26
+131,2023-10-21,17:54,Veggie Supreme,Veggie,M,3,17,51
+132,2023-09-30,12:43,Margherita,Classic,S,1,12,12
+133,2023-07-31,18:02,Margherita,Classic,S,2,12,24
+134,2023-04-21,22:33,Margherita,Classic,L,2,18,36
+135,2023-04-11,12:33,BBQ Chicken,Chicken,L,1,22,22
+136,2023-08-17,21:21,Veggie Supreme,Veggie,M,2,17,34
+137,2023-04-22,13:29,Margherita,Classic,L,3,18,54
+138,2023-08-31,11:35,Meat Lovers,Supreme,M,3,20,60
+139,2023-01-04,12:48,Meat Lovers,Supreme,M,3,20,60
+140,2023-03-03,19:07,Pepperoni,Classic,L,1,20,20
+141,2023-10-27,12:53,Hawaiian,Classic,L,1,19,19
+142,2023-01-20,13:00,Pepperoni,Classic,M,2,17,34
+143,2023-10-20,20:12,BBQ Chicken,Chicken,L,1,22,22
+144,2023-06-27,21:22,Pepperoni,Classic,M,1,17,17
+145,2023-06-17,17:36,Margherita,Classic,S,1,12,12
+146,2023-02-07,22:30,Margherita,Classic,S,2,12,24
+147,2023-08-24,21:55,BBQ Chicken,Chicken,S,2,15,30
+148,2023-03-17,11:39,Meat Lovers,Supreme,S,3,16,48
+149,2023-12-27,20:29,BBQ Chicken,Chicken,S,1,15,15
+150,2023-01-05,12:25,Meat Lovers,Supreme,S,1,16,16
+151,2023-02-11,14:07,Meat Lovers,Supreme,L,1,25,25
+152,2023-12-19,17:24,Margherita,Classic,S,3,12,36
+153,2023-11-05,19:38,BBQ Chicken,Chicken,M,2,18,36
+154,2023-03-08,18:51,Veggie Supreme,Veggie,S,2,14,28
+155,2023-08-19,21:37,Margherita,Classic,S,1,12,12
+156,2023-10-16,12:01,Pepperoni,Classic,S,3,14,42
+157,2023-11-26,12:12,Hawaiian,Classic,S,3,13,39
+158,2023-06-06,21:46,Hawaiian,Classic,S,2,13,26
+159,2023-04-05,20:35,Pepperoni,Classic,L,3,20,60
+160,2023-03-10,22:09,Meat Lovers,Supreme,M,3,20,60
+161,2023-10-30,13:11,Pepperoni,Classic,S,2,14,28
+162,2023-07-29,20:42,Hawaiian,Classic,S,1,13,13
+163,2023-11-24,17:27,Pepperoni,Classic,S,2,14,28
+164,2023-02-20,17:21,BBQ Chicken,Chicken,L,1,22,22
+165,2023-10-29,12:45,Hawaiian,Classic,M,3,16,48
+166,2023-11-09,12:54,BBQ Chicken,Chicken,L,1,22,22
+167,2023-11-05,14:56,Veggie Supreme,Veggie,M,1,17,17
+168,2023-10-18,11:25,BBQ Chicken,Chicken,M,2,18,36
+169,2023-07-29,19:16,BBQ Chicken,Chicken,L,3,22,66
+170,2023-06-28,11:06,Hawaiian,Classic,M,1,16,16
+171,2023-12-10,11:42,Meat Lovers,Supreme,M,2,20,40
+172,2023-02-18,14:40,Margherita,Classic,M,2,15,30
+173,2023-03-04,17:06,Margherita,Classic,S,2,12,24
+174,2023-08-03,19:31,Meat Lovers,Supreme,S,1,16,16
+175,2023-10-13,19:17,Margherita,Classic,M,3,15,45
+176,2023-06-24,22:27,Margherita,Classic,M,2,15,30
+177,2023-06-15,20:00,Veggie Supreme,Veggie,L,3,21,63
+178,2023-05-11,12:18,Meat Lovers,Supreme,M,1,20,20
+179,2023-03-28,18:06,Veggie Supreme,Veggie,S,1,14,14
+180,2023-09-04,13:58,Veggie Supreme,Veggie,M,1,17,17
+181,2023-08-27,19:32,Hawaiian,Classic,L,2,19,38
+182,2023-10-18,12:31,Meat Lovers,Supreme,L,1,25,25
+183,2023-07-01,13:54,Pepperoni,Classic,L,2,20,40
+184,2023-09-20,21:18,Veggie Supreme,Veggie,L,1,21,21
+185,2023-07-07,17:46,Veggie Supreme,Veggie,L,2,21,42
+186,2023-07-14,20:19,Veggie Supreme,Veggie,S,2,14,28
+187,2023-09-13,18:52,Hawaiian,Classic,L,2,19,38
+188,2023-12-08,17:09,Meat Lovers,Supreme,L,2,25,50
+189,2023-08-03,17:49,BBQ Chicken,Chicken,S,2,15,30
+190,2023-01-09,21:24,Margherita,Classic,M,2,15,30
+191,2023-08-23,18:57,Veggie Supreme,Veggie,S,2,14,28
+192,2023-08-03,22:17,Veggie Supreme,Veggie,M,1,17,17
+193,2023-02-03,17:37,Pepperoni,Classic,L,1,20,20
+194,2023-12-28,13:56,Meat Lovers,Supreme,L,2,25,50
+195,2023-09-25,21:06,Pepperoni,Classic,S,1,14,14
+196,2023-07-09,18:59,Meat Lovers,Supreme,L,1,25,25
+197,2023-11-03,13:25,Veggie Supreme,Veggie,S,3,14,42
+198,2023-10-23,20:48,BBQ Chicken,Chicken,L,3,22,66
+199,2023-11-06,22:21,Veggie Supreme,Veggie,S,2,14,28
+200,2023-02-05,19:34,Hawaiian,Classic,L,1,19,19
+201,2023-12-31,11:25,Pepperoni,Classic,S,1,14,14
+202,2023-07-20,11:24,Veggie Supreme,Veggie,L,2,21,42
+203,2023-01-25,13:49,Veggie Supreme,Veggie,L,2,21,42
+204,2023-04-12,19:36,Hawaiian,Classic,L,3,19,57
+205,2023-11-01,12:56,Margherita,Classic,L,2,18,36
+206,2023-03-21,21:16,Veggie Supreme,Veggie,M,2,17,34
+207,2023-07-19,11:11,BBQ Chicken,Chicken,M,1,18,18
+208,2023-12-31,18:15,Margherita,Classic,L,2,18,36
+209,2023-03-27,22:14,Veggie Supreme,Veggie,L,1,21,21
+210,2023-06-25,13:22,Veggie Supreme,Veggie,M,3,17,51
+211,2023-04-13,13:23,BBQ Chicken,Chicken,S,2,15,30
+212,2023-05-11,18:54,Hawaiian,Classic,L,3,19,57
+213,2023-01-04,17:12,Pepperoni,Classic,S,1,14,14
+214,2023-04-18,13:34,Pepperoni,Classic,M,2,17,34
+215,2023-09-08,21:17,BBQ Chicken,Chicken,L,3,22,66
+216,2023-10-29,12:48,Veggie Supreme,Veggie,M,1,17,17
+217,2023-08-24,20:46,Margherita,Classic,M,2,15,30
+218,2023-12-25,17:29,Margherita,Classic,L,1,18,18
+219,2023-05-22,12:03,Pepperoni,Classic,M,1,17,17
+220,2023-06-02,11:45,Margherita,Classic,L,1,18,18
+221,2023-12-10,13:57,Veggie Supreme,Veggie,S,1,14,14
+222,2023-07-17,22:23,BBQ Chicken,Chicken,M,1,18,18
+223,2023-08-14,14:03,BBQ Chicken,Chicken,S,3,15,45
+224,2023-11-06,21:45,Pepperoni,Classic,L,2,20,40
+225,2023-11-09,11:57,BBQ Chicken,Chicken,M,1,18,18
+226,2023-09-18,17:08,BBQ Chicken,Chicken,M,1,18,18
+227,2023-03-02,13:49,Pepperoni,Classic,M,1,17,17
+228,2023-08-04,19:37,Veggie Supreme,Veggie,S,3,14,42
+229,2023-03-30,22:36,Pepperoni,Classic,L,1,20,20
+230,2023-11-19,11:08,BBQ Chicken,Chicken,S,2,15,30
+231,2023-11-28,13:39,Margherita,Classic,S,3,12,36
+232,2023-08-14,22:07,BBQ Chicken,Chicken,S,2,15,30
+233,2023-02-06,11:27,Veggie Supreme,Veggie,S,1,14,14
+234,2023-04-24,22:28,BBQ Chicken,Chicken,M,3,18,54
+235,2023-02-25,19:12,Veggie Supreme,Veggie,S,2,14,28
+236,2023-08-04,20:32,BBQ Chicken,Chicken,L,1,22,22
+237,2023-09-26,17:52,Pepperoni,Classic,L,3,20,60
+238,2023-07-07,13:44,Pepperoni,Classic,S,3,14,42
+239,2023-01-31,18:31,BBQ Chicken,Chicken,S,2,15,30
+240,2023-02-08,14:01,Meat Lovers,Supreme,S,1,16,16
+241,2023-01-12,14:12,Meat Lovers,Supreme,L,1,25,25
+242,2023-08-21,18:59,Veggie Supreme,Veggie,L,2,21,42
+243,2023-03-15,18:27,Hawaiian,Classic,L,2,19,38
+244,2023-02-06,14:19,Hawaiian,Classic,M,3,16,48
+245,2023-07-11,22:16,Pepperoni,Classic,M,1,17,17
+246,2023-01-22,19:17,Pepperoni,Classic,M,3,17,51
+247,2023-10-12,19:34,Hawaiian,Classic,S,3,13,39
+248,2023-01-29,12:46,BBQ Chicken,Chicken,L,2,22,44
+249,2023-01-26,12:28,Hawaiian,Classic,S,3,13,39
+250,2023-02-08,21:28,BBQ Chicken,Chicken,M,3,18,54
+251,2023-03-25,19:02,Margherita,Classic,M,1,15,15
+252,2023-01-21,21:58,Hawaiian,Classic,M,3,16,48
+253,2023-09-14,12:14,Pepperoni,Classic,S,3,14,42
+254,2023-11-16,20:17,Hawaiian,Classic,L,2,19,38
+255,2023-05-25,14:14,BBQ Chicken,Chicken,M,2,18,36
+256,2023-07-18,20:52,Hawaiian,Classic,M,3,16,48
+257,2023-02-15,22:13,Margherita,Classic,M,1,15,15
+258,2023-06-15,14:21,Meat Lovers,Supreme,S,1,16,16
+259,2023-12-10,21:16,Veggie Supreme,Veggie,M,2,17,34
+260,2023-11-16,13:30,Meat Lovers,Supreme,L,1,25,25
+261,2023-08-05,22:40,BBQ Chicken,Chicken,M,3,18,54
+262,2023-03-29,14:56,Meat Lovers,Supreme,L,2,25,50
+263,2023-03-27,11:09,Pepperoni,Classic,S,2,14,28
+264,2023-08-13,11:29,Margherita,Classic,S,2,12,24
+265,2023-04-13,13:25,Meat Lovers,Supreme,M,2,20,40
+266,2023-05-23,13:43,Margherita,Classic,L,1,18,18
+267,2023-05-03,12:08,Margherita,Classic,M,2,15,30
+268,2023-12-14,22:46,BBQ Chicken,Chicken,L,3,22,66
+269,2023-03-25,22:57,Meat Lovers,Supreme,M,3,20,60
+270,2023-01-03,14:41,Meat Lovers,Supreme,L,2,25,50
+271,2023-01-12,11:24,Veggie Supreme,Veggie,L,2,21,42
+272,2023-05-27,20:44,Veggie Supreme,Veggie,L,1,21,21
+273,2023-07-02,14:17,Meat Lovers,Supreme,M,3,20,60
+274,2023-05-30,14:40,BBQ Chicken,Chicken,L,2,22,44
+275,2023-08-31,21:53,Margherita,Classic,L,1,18,18
+276,2023-12-16,18:23,Hawaiian,Classic,S,2,13,26
+277,2023-01-20,18:48,BBQ Chicken,Chicken,S,2,15,30
+278,2023-04-27,14:01,Pepperoni,Classic,M,3,17,51
+279,2023-08-31,22:11,BBQ Chicken,Chicken,S,2,15,30
+280,2023-02-09,17:34,Pepperoni,Classic,M,3,17,51
+281,2023-10-25,12:01,Veggie Supreme,Veggie,S,2,14,28
+282,2023-02-10,14:46,Meat Lovers,Supreme,L,1,25,25
+283,2023-03-25,22:16,BBQ Chicken,Chicken,S,1,15,15
+284,2023-01-28,11:04,Margherita,Classic,S,3,12,36
+285,2023-10-30,12:02,Meat Lovers,Supreme,M,2,20,40
+286,2023-04-03,12:40,Margherita,Classic,S,3,12,36
+287,2023-01-01,12:19,Hawaiian,Classic,S,3,13,39
+288,2023-06-24,21:48,Margherita,Classic,L,3,18,54
+289,2023-04-18,20:49,Meat Lovers,Supreme,M,1,20,20
+290,2023-10-20,21:00,BBQ Chicken,Chicken,M,1,18,18
+291,2023-09-02,11:48,BBQ Chicken,Chicken,M,2,18,36
+292,2023-10-03,19:42,Meat Lovers,Supreme,M,1,20,20
+293,2023-11-02,19:49,Hawaiian,Classic,M,3,16,48
+294,2023-05-06,14:49,Pepperoni,Classic,L,2,20,40
+295,2023-12-07,14:28,Meat Lovers,Supreme,S,3,16,48
+296,2023-03-27,11:54,Pepperoni,Classic,L,2,20,40
+297,2023-04-24,12:07,Margherita,Classic,L,1,18,18
+298,2023-10-29,17:18,Meat Lovers,Supreme,S,1,16,16
+299,2023-12-27,14:01,Pepperoni,Classic,M,3,17,51
+300,2023-03-14,17:47,Veggie Supreme,Veggie,S,1,14,14
+301,2023-03-18,13:03,Pepperoni,Classic,S,2,14,28
+302,2023-05-12,22:33,Pepperoni,Classic,S,1,14,14
+303,2023-10-06,19:00,Meat Lovers,Supreme,M,3,20,60
+304,2023-03-30,11:11,Pepperoni,Classic,L,3,20,60
+305,2023-11-12,17:48,Margherita,Classic,L,2,18,36
+306,2023-09-24,22:13,Pepperoni,Classic,M,2,17,34
+307,2023-09-22,12:07,Pepperoni,Classic,M,1,17,17
+308,2023-08-09,14:04,Pepperoni,Classic,S,3,14,42
+309,2023-10-27,19:47,Meat Lovers,Supreme,M,2,20,40
+310,2023-12-30,21:20,BBQ Chicken,Chicken,L,3,22,66
+311,2023-04-27,17:35,BBQ Chicken,Chicken,L,3,22,66
+312,2023-11-20,22:18,Pepperoni,Classic,M,1,17,17
+313,2023-02-21,21:46,Hawaiian,Classic,L,2,19,38
+314,2023-06-07,17:12,Hawaiian,Classic,M,1,16,16
+315,2023-12-16,13:43,Pepperoni,Classic,L,1,20,20
+316,2023-06-08,17:41,Veggie Supreme,Veggie,M,2,17,34
+317,2023-09-20,20:55,Veggie Supreme,Veggie,M,3,17,51
+318,2023-05-21,22:20,Meat Lovers,Supreme,S,2,16,32
+319,2023-01-09,18:56,Veggie Supreme,Veggie,M,1,17,17
+320,2023-06-03,14:49,BBQ Chicken,Chicken,L,2,22,44
+321,2023-12-11,14:09,Margherita,Classic,L,2,18,36
+322,2023-03-10,13:43,Pepperoni,Classic,S,3,14,42
+323,2023-05-29,14:36,BBQ Chicken,Chicken,L,3,22,66
+324,2023-05-18,11:56,Meat Lovers,Supreme,S,2,16,32
+325,2023-11-16,11:17,BBQ Chicken,Chicken,M,2,18,36
+326,2023-05-05,17:10,Hawaiian,Classic,M,3,16,48
+327,2023-03-09,18:31,Veggie Supreme,Veggie,M,1,17,17
+328,2023-12-19,17:07,Margherita,Classic,L,2,18,36
+329,2023-07-15,20:01,Hawaiian,Classic,S,3,13,39
+330,2023-06-09,22:07,Pepperoni,Classic,L,2,20,40
+331,2023-10-27,13:21,Meat Lovers,Supreme,M,3,20,60
+332,2023-06-21,17:34,Pepperoni,Classic,L,2,20,40
+333,2023-04-26,14:57,Hawaiian,Classic,S,1,13,13
+334,2023-10-14,18:29,Margherita,Classic,L,1,18,18
+335,2023-05-16,22:44,Hawaiian,Classic,L,2,19,38
+336,2023-01-05,20:00,Margherita,Classic,M,1,15,15
+337,2023-03-25,18:07,Margherita,Classic,S,2,12,24
+338,2023-08-14,14:32,Pepperoni,Classic,S,2,14,28
+339,2023-12-27,13:56,Margherita,Classic,S,3,12,36
+340,2023-11-19,13:25,Hawaiian,Classic,M,3,16,48
+341,2023-09-19,19:14,Meat Lovers,Supreme,S,2,16,32
+342,2023-01-12,18:37,Pepperoni,Classic,S,3,14,42
+343,2023-06-07,22:13,Meat Lovers,Supreme,L,3,25,75
+344,2023-01-14,11:34,Pepperoni,Classic,L,2,20,40
+345,2023-07-25,18:24,Pepperoni,Classic,S,1,14,14
+346,2023-11-06,13:13,Margherita,Classic,M,2,15,30
+347,2023-08-26,13:34,Margherita,Classic,M,1,15,15
+348,2023-05-21,14:20,Pepperoni,Classic,S,3,14,42
+349,2023-03-09,14:31,Hawaiian,Classic,S,3,13,39
+350,2023-11-30,21:59,Meat Lovers,Supreme,S,3,16,48
+351,2023-09-11,19:30,BBQ Chicken,Chicken,S,3,15,45
+352,2023-09-23,12:10,Pepperoni,Classic,S,3,14,42
+353,2023-02-25,13:18,Margherita,Classic,L,1,18,18
+354,2023-11-25,22:50,Hawaiian,Classic,S,3,13,39
+355,2023-02-09,20:51,Veggie Supreme,Veggie,M,3,17,51
+356,2023-06-27,14:34,BBQ Chicken,Chicken,M,2,18,36
+357,2023-08-17,11:54,Pepperoni,Classic,M,3,17,51
+358,2023-09-03,21:09,Pepperoni,Classic,L,1,20,20
+359,2023-03-06,12:49,Veggie Supreme,Veggie,S,1,14,14
+360,2023-12-04,14:35,Margherita,Classic,L,1,18,18
+361,2023-07-07,21:51,Veggie Supreme,Veggie,M,2,17,34
+362,2023-07-15,20:17,BBQ Chicken,Chicken,S,1,15,15
+363,2023-02-11,21:48,Margherita,Classic,S,1,12,12
+364,2023-05-09,21:32,Pepperoni,Classic,M,2,17,34
+365,2023-08-20,19:54,Pepperoni,Classic,L,2,20,40
+366,2023-07-19,11:59,Veggie Supreme,Veggie,L,1,21,21
+367,2023-03-28,21:07,Margherita,Classic,L,3,18,54
+368,2023-04-19,19:23,Margherita,Classic,S,1,12,12
+369,2023-08-20,12:35,BBQ Chicken,Chicken,L,3,22,66
+370,2023-01-28,12:04,Veggie Supreme,Veggie,M,2,17,34
+371,2023-12-18,12:37,Hawaiian,Classic,S,3,13,39
+372,2023-05-16,17:08,Pepperoni,Classic,L,2,20,40
+373,2023-02-18,14:13,Margherita,Classic,S,1,12,12
+374,2023-04-29,12:09,Veggie Supreme,Veggie,L,2,21,42
+375,2023-09-26,20:33,BBQ Chicken,Chicken,M,3,18,54
+376,2023-09-30,17:24,BBQ Chicken,Chicken,M,2,18,36
+377,2023-04-24,22:19,Veggie Supreme,Veggie,L,2,21,42
+378,2023-04-23,19:57,Meat Lovers,Supreme,L,3,25,75
+379,2023-09-25,18:20,Veggie Supreme,Veggie,M,1,17,17
+380,2023-05-06,22:06,Hawaiian,Classic,L,2,19,38
+381,2023-05-30,22:27,Veggie Supreme,Veggie,S,2,14,28
+382,2023-09-15,13:51,BBQ Chicken,Chicken,M,3,18,54
+383,2023-03-29,12:42,Veggie Supreme,Veggie,S,1,14,14
+384,2023-07-03,22:18,Veggie Supreme,Veggie,M,3,17,51
+385,2023-04-18,21:46,Pepperoni,Classic,M,1,17,17
+386,2023-12-30,17:03,BBQ Chicken,Chicken,M,2,18,36
+387,2023-01-10,22:38,BBQ Chicken,Chicken,L,2,22,44
+388,2023-04-22,20:35,Meat Lovers,Supreme,M,2,20,40
+389,2023-11-10,11:13,Meat Lovers,Supreme,S,2,16,32
+390,2023-01-20,13:30,Meat Lovers,Supreme,L,1,25,25
+391,2023-07-05,11:03,Hawaiian,Classic,M,2,16,32
+392,2023-08-15,12:20,Meat Lovers,Supreme,L,1,25,25
+393,2023-07-21,20:59,Margherita,Classic,S,1,12,12
+394,2023-04-29,21:13,BBQ Chicken,Chicken,S,2,15,30
+395,2023-02-24,22:23,Pepperoni,Classic,M,2,17,34
+396,2023-06-08,13:48,Meat Lovers,Supreme,L,2,25,50
+397,2023-06-01,12:57,Meat Lovers,Supreme,S,3,16,48
+398,2023-12-22,21:35,Meat Lovers,Supreme,L,1,25,25
+399,2023-07-02,13:51,Margherita,Classic,L,3,18,54
+400,2023-10-30,20:53,Veggie Supreme,Veggie,S,1,14,14
+401,2023-07-17,19:14,Meat Lovers,Supreme,L,2,25,50
+402,2023-05-04,11:25,Veggie Supreme,Veggie,S,1,14,14
+403,2023-05-18,11:42,Margherita,Classic,M,2,15,30
+404,2023-04-28,11:58,Veggie Supreme,Veggie,L,1,21,21
+405,2023-02-04,19:04,Veggie Supreme,Veggie,S,1,14,14
+406,2023-03-15,20:05,Pepperoni,Classic,M,3,17,51
+407,2023-10-22,17:23,Margherita,Classic,M,1,15,15
+408,2023-07-01,14:59,Margherita,Classic,L,1,18,18
+409,2023-02-05,14:43,Pepperoni,Classic,M,2,17,34
+410,2023-08-08,13:27,Meat Lovers,Supreme,M,2,20,40
+411,2023-04-16,22:43,Margherita,Classic,S,3,12,36
+412,2023-03-25,19:56,Veggie Supreme,Veggie,M,1,17,17
+413,2023-01-07,13:17,BBQ Chicken,Chicken,L,3,22,66
+414,2023-06-03,22:56,Veggie Supreme,Veggie,M,1,17,17
+415,2023-03-23,13:25,Veggie Supreme,Veggie,S,3,14,42
+416,2023-12-11,20:56,Veggie Supreme,Veggie,S,1,14,14
+417,2023-06-27,18:56,Meat Lovers,Supreme,L,1,25,25
+418,2023-03-22,21:33,Hawaiian,Classic,M,3,16,48
+419,2023-06-18,17:16,Pepperoni,Classic,M,2,17,34
+420,2023-07-17,18:20,Veggie Supreme,Veggie,M,2,17,34
+421,2023-04-22,12:33,BBQ Chicken,Chicken,S,3,15,45
+422,2023-03-27,13:39,Meat Lovers,Supreme,L,2,25,50
+423,2023-04-09,13:48,Veggie Supreme,Veggie,M,3,17,51
+424,2023-03-09,22:14,Veggie Supreme,Veggie,L,2,21,42
+425,2023-04-26,19:40,Pepperoni,Classic,M,1,17,17
+426,2023-03-07,12:02,Hawaiian,Classic,S,2,13,26
+427,2023-08-15,14:22,Margherita,Classic,L,2,18,36
+428,2023-07-16,20:09,Hawaiian,Classic,S,1,13,13
+429,2023-03-26,11:46,Meat Lovers,Supreme,M,2,20,40
+430,2023-11-12,20:01,BBQ Chicken,Chicken,S,3,15,45
+431,2023-10-10,14:37,Margherita,Classic,S,3,12,36
+432,2023-01-08,20:47,BBQ Chicken,Chicken,S,2,15,30
+433,2023-09-03,17:11,BBQ Chicken,Chicken,M,3,18,54
+434,2023-01-16,21:54,Veggie Supreme,Veggie,S,2,14,28
+435,2023-09-26,14:37,Pepperoni,Classic,L,3,20,60
+436,2023-09-04,11:24,BBQ Chicken,Chicken,S,1,15,15
+437,2023-06-03,11:34,Veggie Supreme,Veggie,S,1,14,14
+438,2023-05-14,20:56,BBQ Chicken,Chicken,M,3,18,54
+439,2023-12-30,21:23,Pepperoni,Classic,M,3,17,51
+440,2023-03-17,12:47,Veggie Supreme,Veggie,M,2,17,34
+441,2023-06-12,11:50,Pepperoni,Classic,M,3,17,51
+442,2023-10-06,22:16,Veggie Supreme,Veggie,L,2,21,42
+443,2023-09-28,11:19,Veggie Supreme,Veggie,M,2,17,34
+444,2023-09-05,13:05,Margherita,Classic,S,3,12,36
+445,2023-12-09,13:03,Pepperoni,Classic,S,3,14,42
+446,2023-10-21,11:34,Margherita,Classic,S,1,12,12
+447,2023-10-29,20:11,Margherita,Classic,L,1,18,18
+448,2023-12-21,13:17,BBQ Chicken,Chicken,S,2,15,30
+449,2023-09-08,13:26,Pepperoni,Classic,M,2,17,34
+450,2023-05-22,22:34,BBQ Chicken,Chicken,M,3,18,54
+451,2023-11-30,17:24,Meat Lovers,Supreme,M,2,20,40
+452,2023-08-03,11:18,Meat Lovers,Supreme,L,3,25,75
+453,2023-10-02,20:44,Meat Lovers,Supreme,L,1,25,25
+454,2023-09-08,17:59,BBQ Chicken,Chicken,L,2,22,44
+455,2023-04-30,21:35,Margherita,Classic,M,1,15,15
+456,2023-11-16,20:24,Meat Lovers,Supreme,L,1,25,25
+457,2023-08-15,12:29,Margherita,Classic,L,2,18,36
+458,2023-12-27,12:40,Veggie Supreme,Veggie,M,1,17,17
+459,2023-06-07,19:45,Pepperoni,Classic,S,3,14,42
+460,2023-05-29,14:36,BBQ Chicken,Chicken,S,1,15,15
+461,2023-07-20,20:34,Margherita,Classic,M,1,15,15
+462,2023-01-08,20:53,Hawaiian,Classic,M,3,16,48
+463,2023-01-15,18:51,Veggie Supreme,Veggie,M,1,17,17
+464,2023-11-03,17:28,BBQ Chicken,Chicken,L,3,22,66
+465,2023-12-14,12:11,Veggie Supreme,Veggie,L,2,21,42
+466,2023-07-13,13:54,Margherita,Classic,S,3,12,36
+467,2023-09-19,18:16,Veggie Supreme,Veggie,M,2,17,34
+468,2023-10-10,14:41,Margherita,Classic,S,1,12,12
+469,2023-04-19,22:34,Veggie Supreme,Veggie,S,1,14,14
+470,2023-07-08,12:48,Meat Lovers,Supreme,L,1,25,25
+471,2023-03-31,21:48,Meat Lovers,Supreme,M,3,20,60
+472,2023-11-06,17:23,Veggie Supreme,Veggie,S,1,14,14
+473,2023-01-17,13:58,Margherita,Classic,L,1,18,18
+474,2023-07-11,19:10,Veggie Supreme,Veggie,L,2,21,42
+475,2023-02-14,14:18,Hawaiian,Classic,S,1,13,13
+476,2023-04-19,17:44,Pepperoni,Classic,L,2,20,40
+477,2023-01-08,22:22,Meat Lovers,Supreme,S,3,16,48
+478,2023-08-03,14:17,Pepperoni,Classic,M,2,17,34
+479,2023-06-10,18:36,BBQ Chicken,Chicken,L,1,22,22
+480,2023-08-13,19:14,Margherita,Classic,L,2,18,36
+481,2023-10-12,18:50,BBQ Chicken,Chicken,S,2,15,30
+482,2023-07-29,11:56,Hawaiian,Classic,L,2,19,38
+483,2023-06-04,21:37,BBQ Chicken,Chicken,M,2,18,36
+484,2023-03-22,20:34,BBQ Chicken,Chicken,S,3,15,45
+485,2023-10-28,11:20,Meat Lovers,Supreme,S,3,16,48
+486,2023-08-11,17:37,Hawaiian,Classic,S,2,13,26
+487,2023-04-17,19:44,Margherita,Classic,S,2,12,24
+488,2023-05-02,20:33,BBQ Chicken,Chicken,L,3,22,66
+489,2023-02-10,19:47,Pepperoni,Classic,L,1,20,20
+490,2023-04-28,17:23,Pepperoni,Classic,S,3,14,42
+491,2023-07-15,11:00,Hawaiian,Classic,L,1,19,19
+492,2023-07-21,20:34,BBQ Chicken,Chicken,L,3,22,66
+493,2023-05-06,17:37,Veggie Supreme,Veggie,M,2,17,34
+494,2023-11-17,11:44,Pepperoni,Classic,S,2,14,28
+495,2023-12-10,19:44,Hawaiian,Classic,M,3,16,48
+496,2023-12-29,12:50,Pepperoni,Classic,M,3,17,51
+497,2023-05-05,22:41,Veggie Supreme,Veggie,M,1,17,17
+498,2023-02-06,21:34,Meat Lovers,Supreme,M,1,20,20
+499,2023-10-12,13:51,Margherita,Classic,S,2,12,24
+500,2023-03-09,17:48,Veggie Supreme,Veggie,M,1,17,17
+501,2023-12-08,13:50,BBQ Chicken,Chicken,M,2,18,36
+502,2023-04-19,11:20,Meat Lovers,Supreme,L,1,25,25
+503,2023-10-27,20:50,Margherita,Classic,L,1,18,18
+504,2023-04-21,20:50,Veggie Supreme,Veggie,S,3,14,42
+505,2023-09-09,12:56,Pepperoni,Classic,L,1,20,20
+506,2023-12-07,11:16,Veggie Supreme,Veggie,M,3,17,51
+507,2023-03-05,18:10,Meat Lovers,Supreme,S,3,16,48
+508,2023-05-20,12:10,Hawaiian,Classic,S,1,13,13
+509,2023-07-03,12:57,Hawaiian,Classic,M,1,16,16
+510,2023-05-27,20:43,Hawaiian,Classic,M,3,16,48
+511,2023-07-02,12:10,Margherita,Classic,M,3,15,45
+512,2023-07-22,19:49,Margherita,Classic,L,1,18,18
+513,2023-08-07,19:46,Hawaiian,Classic,L,1,19,19
+514,2023-06-12,11:07,Hawaiian,Classic,S,1,13,13
+515,2023-12-03,19:37,BBQ Chicken,Chicken,L,1,22,22
+516,2023-01-13,21:30,Pepperoni,Classic,M,1,17,17
+517,2023-08-02,22:09,Pepperoni,Classic,M,1,17,17
+518,2023-07-23,19:55,Meat Lovers,Supreme,S,2,16,32
+519,2023-10-30,18:07,Pepperoni,Classic,S,3,14,42
+520,2023-01-30,11:35,Margherita,Classic,S,1,12,12
+521,2023-02-06,14:04,Hawaiian,Classic,S,3,13,39
+522,2023-09-14,18:39,Margherita,Classic,M,2,15,30
+523,2023-09-17,22:10,BBQ Chicken,Chicken,L,2,22,44
+524,2023-07-07,18:44,Veggie Supreme,Veggie,L,3,21,63
+525,2023-12-24,14:16,Pepperoni,Classic,M,2,17,34
+526,2023-07-07,12:12,Hawaiian,Classic,M,3,16,48
+527,2023-08-03,22:54,BBQ Chicken,Chicken,M,1,18,18
+528,2023-08-19,17:16,Margherita,Classic,M,1,15,15
+529,2023-09-26,21:18,Margherita,Classic,S,2,12,24
+530,2023-01-31,22:09,Pepperoni,Classic,M,2,17,34
+531,2023-01-14,22:51,Veggie Supreme,Veggie,L,2,21,42
+532,2023-01-30,21:58,Pepperoni,Classic,L,3,20,60
+533,2023-10-17,12:10,Margherita,Classic,S,3,12,36
+534,2023-08-29,18:17,Meat Lovers,Supreme,M,1,20,20
+535,2023-12-09,17:05,Veggie Supreme,Veggie,S,1,14,14
+536,2023-06-05,11:42,BBQ Chicken,Chicken,S,3,15,45
+537,2023-06-11,14:17,BBQ Chicken,Chicken,S,3,15,45
+538,2023-06-26,14:11,BBQ Chicken,Chicken,S,1,15,15
+539,2023-07-05,11:32,Hawaiian,Classic,L,1,19,19
+540,2023-04-30,21:20,BBQ Chicken,Chicken,S,1,15,15
+541,2023-01-24,17:03,Margherita,Classic,M,1,15,15
+542,2023-01-21,19:11,Veggie Supreme,Veggie,M,1,17,17
+543,2023-04-11,20:40,BBQ Chicken,Chicken,L,2,22,44
+544,2023-09-13,14:40,Hawaiian,Classic,L,1,19,19
+545,2023-01-13,21:35,Pepperoni,Classic,S,1,14,14
+546,2023-06-15,22:32,Hawaiian,Classic,S,3,13,39
+547,2023-06-22,11:23,Hawaiian,Classic,M,3,16,48
+548,2023-01-28,20:20,Hawaiian,Classic,M,2,16,32
+549,2023-03-06,20:42,BBQ Chicken,Chicken,S,1,15,15
+550,2023-02-18,12:52,Hawaiian,Classic,L,1,19,19
+551,2023-03-15,11:37,Pepperoni,Classic,M,1,17,17
+552,2023-12-22,19:24,BBQ Chicken,Chicken,L,2,22,44
+553,2023-01-17,20:23,Veggie Supreme,Veggie,L,1,21,21
+554,2023-08-16,12:37,Margherita,Classic,L,3,18,54
+555,2023-04-14,14:26,Meat Lovers,Supreme,S,2,16,32
+556,2023-07-06,11:33,Veggie Supreme,Veggie,M,3,17,51
+557,2023-08-12,11:54,Pepperoni,Classic,L,1,20,20
+558,2023-05-06,19:52,Hawaiian,Classic,S,3,13,39
+559,2023-08-16,17:31,BBQ Chicken,Chicken,S,3,15,45
+560,2023-08-05,11:21,BBQ Chicken,Chicken,L,1,22,22
+561,2023-06-06,14:12,Hawaiian,Classic,L,2,19,38
+562,2023-01-04,17:54,Veggie Supreme,Veggie,M,3,17,51
+563,2023-05-23,22:40,Margherita,Classic,L,2,18,36
+564,2023-07-18,12:24,Pepperoni,Classic,L,1,20,20
+565,2023-12-05,11:07,Hawaiian,Classic,L,3,19,57
+566,2023-11-17,14:37,Meat Lovers,Supreme,S,3,16,48
+567,2023-06-08,18:25,Margherita,Classic,M,1,15,15
+568,2023-03-25,19:55,Meat Lovers,Supreme,S,2,16,32
+569,2023-08-14,11:57,Veggie Supreme,Veggie,M,1,17,17
+570,2023-10-21,22:17,Meat Lovers,Supreme,M,2,20,40
+571,2023-08-11,12:05,Veggie Supreme,Veggie,S,3,14,42
+572,2023-04-18,19:12,Pepperoni,Classic,L,3,20,60
+573,2023-06-05,17:15,Hawaiian,Classic,L,3,19,57
+574,2023-03-31,20:10,Veggie Supreme,Veggie,S,2,14,28
+575,2023-01-19,12:53,Pepperoni,Classic,M,2,17,34
+576,2023-09-17,21:58,Veggie Supreme,Veggie,M,1,17,17
+577,2023-04-17,14:01,Pepperoni,Classic,L,1,20,20
+578,2023-12-28,20:46,Meat Lovers,Supreme,S,3,16,48
+579,2023-02-08,20:23,Pepperoni,Classic,M,1,17,17
+580,2023-03-27,21:09,Hawaiian,Classic,S,2,13,26
+581,2023-09-12,18:59,Pepperoni,Classic,L,3,20,60
+582,2023-10-05,17:28,BBQ Chicken,Chicken,S,1,15,15
+583,2023-01-10,22:55,BBQ Chicken,Chicken,M,3,18,54
+584,2023-05-09,11:06,Margherita,Classic,L,1,18,18
+585,2023-04-04,17:38,BBQ Chicken,Chicken,M,2,18,36
+586,2023-01-17,20:28,Hawaiian,Classic,S,3,13,39
+587,2023-03-23,18:00,Pepperoni,Classic,M,1,17,17
+588,2023-04-26,13:10,Margherita,Classic,S,1,12,12
+589,2023-07-12,12:55,Veggie Supreme,Veggie,S,1,14,14
+590,2023-03-09,19:55,BBQ Chicken,Chicken,S,3,15,45
+591,2023-03-17,19:44,Hawaiian,Classic,L,3,19,57
+592,2023-11-23,21:20,Meat Lovers,Supreme,L,2,25,50
+593,2023-03-25,20:44,Veggie Supreme,Veggie,S,3,14,42
+594,2023-04-22,20:45,Margherita,Classic,L,2,18,36
+595,2023-09-28,17:02,BBQ Chicken,Chicken,L,1,22,22
+596,2023-06-13,18:03,BBQ Chicken,Chicken,M,1,18,18
+597,2023-06-30,13:44,Veggie Supreme,Veggie,L,2,21,42
+598,2023-06-30,17:56,Hawaiian,Classic,M,2,16,32
+599,2023-12-23,22:20,Veggie Supreme,Veggie,L,3,21,63
+600,2023-12-08,20:11,Meat Lovers,Supreme,L,3,25,75
+601,2023-08-27,21:22,Pepperoni,Classic,M,2,17,34
+602,2023-07-09,19:50,Meat Lovers,Supreme,S,2,16,32
+603,2023-02-16,22:20,Meat Lovers,Supreme,S,1,16,16
+604,2023-09-29,13:41,Pepperoni,Classic,L,2,20,40
+605,2023-09-12,17:10,Pepperoni,Classic,M,1,17,17
+606,2023-09-30,20:46,Margherita,Classic,L,1,18,18
+607,2023-12-23,11:24,BBQ Chicken,Chicken,S,1,15,15
+608,2023-03-29,13:31,BBQ Chicken,Chicken,M,1,18,18
+609,2023-06-16,17:16,Pepperoni,Classic,L,1,20,20
+610,2023-03-14,12:19,Hawaiian,Classic,S,3,13,39
+611,2023-12-03,20:47,Veggie Supreme,Veggie,L,1,21,21
+612,2023-12-03,13:35,Hawaiian,Classic,M,1,16,16
+613,2023-12-05,19:39,Meat Lovers,Supreme,M,1,20,20
+614,2023-09-27,20:23,BBQ Chicken,Chicken,S,3,15,45
+615,2023-06-17,11:04,BBQ Chicken,Chicken,M,1,18,18
+616,2023-08-28,19:18,Hawaiian,Classic,L,3,19,57
+617,2023-03-30,14:43,Pepperoni,Classic,M,3,17,51
+618,2023-11-09,22:55,BBQ Chicken,Chicken,M,3,18,54
+619,2023-03-24,20:15,Hawaiian,Classic,S,1,13,13
+620,2023-01-12,13:04,BBQ Chicken,Chicken,S,2,15,30
+621,2023-04-07,20:13,Veggie Supreme,Veggie,M,3,17,51
+622,2023-02-02,14:40,BBQ Chicken,Chicken,M,1,18,18
+623,2023-02-16,11:12,Hawaiian,Classic,M,3,16,48
+624,2023-03-20,13:18,Meat Lovers,Supreme,S,1,16,16
+625,2023-10-07,12:40,Margherita,Classic,M,2,15,30
+626,2023-06-06,18:05,Pepperoni,Classic,S,2,14,28
+627,2023-06-18,18:19,Margherita,Classic,S,3,12,36
+628,2023-06-26,13:02,Pepperoni,Classic,M,1,17,17
+629,2023-10-18,14:23,Pepperoni,Classic,M,2,17,34
+630,2023-06-03,19:28,Meat Lovers,Supreme,L,1,25,25
+631,2023-05-28,20:34,Pepperoni,Classic,M,1,17,17
+632,2023-10-17,22:14,BBQ Chicken,Chicken,M,1,18,18
+633,2023-12-18,17:58,Hawaiian,Classic,L,2,19,38
+634,2023-03-06,11:09,Veggie Supreme,Veggie,L,3,21,63
+635,2023-05-30,21:58,Meat Lovers,Supreme,M,2,20,40
+636,2023-01-25,11:48,Veggie Supreme,Veggie,L,1,21,21
+637,2023-05-17,17:09,Hawaiian,Classic,S,1,13,13
+638,2023-02-15,14:05,Meat Lovers,Supreme,S,2,16,32
+639,2023-10-10,19:51,BBQ Chicken,Chicken,S,3,15,45
+640,2023-09-28,19:08,BBQ Chicken,Chicken,M,3,18,54
+641,2023-09-05,13:56,Margherita,Classic,M,2,15,30
+642,2023-07-31,13:48,Veggie Supreme,Veggie,L,3,21,63
+643,2023-02-16,11:56,Meat Lovers,Supreme,S,3,16,48
+644,2023-10-17,11:49,BBQ Chicken,Chicken,M,2,18,36
+645,2023-06-10,18:29,Pepperoni,Classic,M,2,17,34
+646,2023-05-07,19:12,Meat Lovers,Supreme,L,2,25,50
+647,2023-12-24,19:45,BBQ Chicken,Chicken,M,2,18,36
+648,2023-07-28,22:42,Margherita,Classic,L,1,18,18
+649,2023-10-11,21:08,Pepperoni,Classic,L,1,20,20
+650,2023-09-15,19:58,Hawaiian,Classic,M,2,16,32
+651,2023-06-17,20:42,Veggie Supreme,Veggie,L,2,21,42
+652,2023-12-20,19:57,Margherita,Classic,S,2,12,24
+653,2023-09-13,19:53,Hawaiian,Classic,L,1,19,19
+654,2023-11-07,22:49,Margherita,Classic,S,2,12,24
+655,2023-02-07,11:04,Margherita,Classic,M,1,15,15
+656,2023-08-30,21:46,Hawaiian,Classic,L,3,19,57
+657,2023-03-10,14:59,BBQ Chicken,Chicken,M,3,18,54
+658,2023-06-02,13:57,Hawaiian,Classic,S,1,13,13
+659,2023-11-07,13:31,Veggie Supreme,Veggie,M,2,17,34
+660,2023-06-26,17:48,Veggie Supreme,Veggie,S,1,14,14
+661,2023-01-06,19:38,Meat Lovers,Supreme,S,2,16,32
+662,2023-09-18,17:11,BBQ Chicken,Chicken,M,1,18,18
+663,2023-08-02,13:36,Veggie Supreme,Veggie,M,3,17,51
+664,2023-04-22,11:54,Veggie Supreme,Veggie,M,1,17,17
+665,2023-05-14,22:21,Meat Lovers,Supreme,S,2,16,32
+666,2023-07-28,18:50,Meat Lovers,Supreme,M,2,20,40
+667,2023-04-25,11:41,Hawaiian,Classic,L,2,19,38
+668,2023-06-16,12:18,Meat Lovers,Supreme,L,2,25,50
+669,2023-06-01,21:08,Margherita,Classic,M,1,15,15
+670,2023-01-19,18:00,Veggie Supreme,Veggie,M,2,17,34
+671,2023-05-21,18:28,Veggie Supreme,Veggie,S,1,14,14
+672,2023-11-16,18:16,Veggie Supreme,Veggie,S,2,14,28
+673,2023-11-01,18:48,Veggie Supreme,Veggie,S,1,14,14
+674,2023-03-03,17:58,Veggie Supreme,Veggie,L,3,21,63
+675,2023-01-29,18:59,Margherita,Classic,M,1,15,15
+676,2023-04-30,21:56,Meat Lovers,Supreme,S,3,16,48
+677,2023-12-30,11:06,Meat Lovers,Supreme,S,3,16,48
+678,2023-05-27,21:14,BBQ Chicken,Chicken,L,1,22,22
+679,2023-01-30,18:50,Pepperoni,Classic,M,2,17,34
+680,2023-07-23,14:35,Hawaiian,Classic,S,1,13,13
+681,2023-06-22,21:44,Meat Lovers,Supreme,L,1,25,25
+682,2023-05-03,13:18,BBQ Chicken,Chicken,M,2,18,36
+683,2023-11-16,22:03,BBQ Chicken,Chicken,L,2,22,44
+684,2023-04-17,22:42,Pepperoni,Classic,M,1,17,17
+685,2023-12-14,18:55,Margherita,Classic,S,2,12,24
+686,2023-11-10,21:38,Pepperoni,Classic,S,3,14,42
+687,2023-07-30,21:58,Hawaiian,Classic,S,3,13,39
+688,2023-08-08,12:16,BBQ Chicken,Chicken,S,2,15,30
+689,2023-10-19,21:21,Meat Lovers,Supreme,M,2,20,40
+690,2023-09-26,19:56,Veggie Supreme,Veggie,L,2,21,42
+691,2023-04-04,18:43,BBQ Chicken,Chicken,L,1,22,22
+692,2023-08-06,20:50,Pepperoni,Classic,L,2,20,40
+693,2023-11-14,22:37,Margherita,Classic,L,3,18,54
+694,2023-06-15,21:00,Meat Lovers,Supreme,S,1,16,16
+695,2023-04-20,14:06,Meat Lovers,Supreme,M,3,20,60
+696,2023-07-26,22:23,Hawaiian,Classic,M,1,16,16
+697,2023-12-06,14:07,Margherita,Classic,S,3,12,36
+698,2023-01-22,11:31,BBQ Chicken,Chicken,L,1,22,22
+699,2023-11-12,12:47,Meat Lovers,Supreme,S,2,16,32
+700,2023-07-06,21:06,Veggie Supreme,Veggie,M,2,17,34
+701,2023-09-15,17:53,Veggie Supreme,Veggie,M,3,17,51
+702,2023-10-03,21:30,BBQ Chicken,Chicken,S,2,15,30
+703,2023-12-31,21:12,Margherita,Classic,L,3,18,54
+704,2023-07-06,22:10,Meat Lovers,Supreme,L,1,25,25
+705,2023-10-18,13:13,Pepperoni,Classic,S,3,14,42
+706,2023-07-26,18:34,BBQ Chicken,Chicken,S,1,15,15
+707,2023-05-05,17:03,Veggie Supreme,Veggie,S,3,14,42
+708,2023-01-19,18:42,Margherita,Classic,L,3,18,54
+709,2023-05-19,20:04,BBQ Chicken,Chicken,S,3,15,45
+710,2023-05-29,20:53,Margherita,Classic,M,2,15,30
+711,2023-01-14,13:17,BBQ Chicken,Chicken,L,2,22,44
+712,2023-07-29,13:20,Hawaiian,Classic,S,3,13,39
+713,2023-02-28,17:53,Pepperoni,Classic,M,3,17,51
+714,2023-11-17,20:00,Hawaiian,Classic,M,2,16,32
+715,2023-08-30,21:45,Meat Lovers,Supreme,M,2,20,40
+716,2023-04-22,13:42,Hawaiian,Classic,M,2,16,32
+717,2023-06-15,18:29,Veggie Supreme,Veggie,S,2,14,28
+718,2023-10-20,18:35,Meat Lovers,Supreme,M,3,20,60
+719,2023-12-30,12:19,Veggie Supreme,Veggie,M,2,17,34
+720,2023-07-28,20:54,Meat Lovers,Supreme,M,3,20,60
+721,2023-01-07,19:46,BBQ Chicken,Chicken,S,3,15,45
+722,2023-03-29,17:34,BBQ Chicken,Chicken,S,2,15,30
+723,2023-08-27,17:07,Veggie Supreme,Veggie,M,2,17,34
+724,2023-10-03,11:54,Hawaiian,Classic,S,1,13,13
+725,2023-03-05,21:18,Meat Lovers,Supreme,L,2,25,50
+726,2023-03-12,12:58,Hawaiian,Classic,M,2,16,32
+727,2023-08-04,14:14,Veggie Supreme,Veggie,L,1,21,21
+728,2023-05-06,14:39,Hawaiian,Classic,L,3,19,57
+729,2023-04-20,21:29,Hawaiian,Classic,M,3,16,48
+730,2023-01-28,11:12,Hawaiian,Classic,S,2,13,26
+731,2023-03-27,18:37,Meat Lovers,Supreme,M,3,20,60
+732,2023-01-11,22:04,Meat Lovers,Supreme,M,2,20,40
+733,2023-12-21,14:22,Margherita,Classic,S,3,12,36
+734,2023-08-11,11:54,Pepperoni,Classic,S,2,14,28
+735,2023-09-22,11:47,Pepperoni,Classic,L,1,20,20
+736,2023-04-16,13:54,Veggie Supreme,Veggie,S,1,14,14
+737,2023-02-09,13:20,Pepperoni,Classic,S,1,14,14
+738,2023-11-28,19:59,Margherita,Classic,L,2,18,36
+739,2023-10-22,17:31,Meat Lovers,Supreme,S,1,16,16
+740,2023-12-03,22:18,Veggie Supreme,Veggie,S,2,14,28
+741,2023-09-27,20:59,Margherita,Classic,S,3,12,36
+742,2023-07-10,20:52,Meat Lovers,Supreme,L,3,25,75
+743,2023-08-25,22:31,Veggie Supreme,Veggie,M,3,17,51
+744,2023-03-13,12:13,BBQ Chicken,Chicken,M,3,18,54
+745,2023-09-13,11:58,Veggie Supreme,Veggie,L,1,21,21
+746,2023-07-09,17:30,Meat Lovers,Supreme,S,2,16,32
+747,2023-03-25,12:03,Veggie Supreme,Veggie,S,3,14,42
+748,2023-04-24,14:12,Margherita,Classic,M,1,15,15
+749,2023-09-30,14:49,BBQ Chicken,Chicken,S,3,15,45
+750,2023-06-23,19:25,BBQ Chicken,Chicken,S,3,15,45
+751,2023-08-17,17:15,Pepperoni,Classic,M,2,17,34
+752,2023-10-13,18:28,Meat Lovers,Supreme,M,2,20,40
+753,2023-09-26,22:20,Margherita,Classic,L,3,18,54
+754,2023-07-20,20:30,Veggie Supreme,Veggie,L,2,21,42
+755,2023-11-09,22:46,Margherita,Classic,L,3,18,54
+756,2023-04-08,14:14,Hawaiian,Classic,S,1,13,13
+757,2023-03-13,20:00,BBQ Chicken,Chicken,M,2,18,36
+758,2023-05-19,17:32,Pepperoni,Classic,S,1,14,14
+759,2023-12-07,22:21,Pepperoni,Classic,M,1,17,17
+760,2023-07-11,17:48,BBQ Chicken,Chicken,L,3,22,66
+761,2023-12-10,13:01,BBQ Chicken,Chicken,L,3,22,66
+762,2023-09-30,22:27,Pepperoni,Classic,M,3,17,51
+763,2023-10-20,20:21,Pepperoni,Classic,S,3,14,42
+764,2023-06-13,20:57,Margherita,Classic,S,3,12,36
+765,2023-07-07,18:59,BBQ Chicken,Chicken,M,3,18,54
+766,2023-10-11,12:47,Margherita,Classic,L,2,18,36
+767,2023-05-17,14:11,Meat Lovers,Supreme,S,1,16,16
+768,2023-10-17,14:53,Pepperoni,Classic,S,2,14,28
+769,2023-12-26,19:23,Veggie Supreme,Veggie,L,2,21,42
+770,2023-10-10,13:34,Hawaiian,Classic,S,1,13,13
+771,2023-02-13,18:22,Pepperoni,Classic,L,3,20,60
+772,2023-06-25,17:53,Margherita,Classic,M,2,15,30
+773,2023-05-29,17:51,Meat Lovers,Supreme,S,2,16,32
+774,2023-10-21,18:57,Meat Lovers,Supreme,L,2,25,50
+775,2023-01-25,11:57,Veggie Supreme,Veggie,M,1,17,17
+776,2023-12-29,13:22,Hawaiian,Classic,L,2,19,38
+777,2023-05-29,22:39,BBQ Chicken,Chicken,M,2,18,36
+778,2023-12-11,19:04,Pepperoni,Classic,S,1,14,14
+779,2023-11-07,13:44,Meat Lovers,Supreme,S,1,16,16
+780,2023-03-14,18:00,Hawaiian,Classic,L,2,19,38
+781,2023-09-24,20:38,Pepperoni,Classic,S,3,14,42
+782,2023-08-08,17:38,Pepperoni,Classic,S,3,14,42
+783,2023-06-11,14:24,Hawaiian,Classic,S,3,13,39
+784,2023-10-05,13:00,Margherita,Classic,S,3,12,36
+785,2023-07-01,17:21,Meat Lovers,Supreme,L,1,25,25
+786,2023-07-27,13:16,Margherita,Classic,M,2,15,30
+787,2023-05-21,11:47,Meat Lovers,Supreme,S,2,16,32
+788,2023-06-12,13:07,Veggie Supreme,Veggie,L,2,21,42
+789,2023-10-10,21:55,BBQ Chicken,Chicken,M,1,18,18
+790,2023-02-27,17:33,Pepperoni,Classic,L,1,20,20
+791,2023-01-20,13:49,Pepperoni,Classic,S,1,14,14
+792,2023-01-14,20:54,BBQ Chicken,Chicken,L,3,22,66
+793,2023-08-27,17:34,BBQ Chicken,Chicken,L,2,22,44
+794,2023-02-13,21:16,BBQ Chicken,Chicken,M,1,18,18
+795,2023-12-21,11:05,Pepperoni,Classic,M,1,17,17
+796,2023-08-27,14:58,Hawaiian,Classic,M,1,16,16
+797,2023-12-12,11:01,BBQ Chicken,Chicken,M,3,18,54
+798,2023-06-20,13:44,Pepperoni,Classic,L,3,20,60
+799,2023-04-13,17:15,BBQ Chicken,Chicken,M,2,18,36
+800,2023-08-18,21:52,Veggie Supreme,Veggie,L,2,21,42
+801,2023-06-20,21:29,Meat Lovers,Supreme,M,1,20,20
+802,2023-04-18,13:05,Pepperoni,Classic,M,3,17,51
+803,2023-04-06,12:19,Meat Lovers,Supreme,L,3,25,75
+804,2023-11-19,19:16,Hawaiian,Classic,L,1,19,19
+805,2023-10-24,14:21,Meat Lovers,Supreme,L,2,25,50
+806,2023-07-12,19:12,BBQ Chicken,Chicken,M,3,18,54
+807,2023-11-12,12:32,Pepperoni,Classic,S,3,14,42
+808,2023-08-21,12:18,Veggie Supreme,Veggie,L,1,21,21
+809,2023-02-16,22:24,Hawaiian,Classic,M,1,16,16
+810,2023-09-05,17:09,Meat Lovers,Supreme,M,1,20,20
+811,2023-11-10,13:40,Margherita,Classic,M,3,15,45
+812,2023-04-26,12:34,BBQ Chicken,Chicken,L,1,22,22
+813,2023-08-02,17:01,Hawaiian,Classic,S,2,13,26
+814,2023-02-23,14:48,BBQ Chicken,Chicken,M,3,18,54
+815,2023-07-06,22:56,Hawaiian,Classic,L,3,19,57
+816,2023-08-27,14:59,Veggie Supreme,Veggie,L,2,21,42
+817,2023-05-10,13:26,Meat Lovers,Supreme,L,1,25,25
+818,2023-09-11,13:16,Hawaiian,Classic,S,1,13,13
+819,2023-03-31,14:53,Veggie Supreme,Veggie,L,1,21,21
+820,2023-05-31,12:06,Veggie Supreme,Veggie,S,1,14,14
+821,2023-10-12,14:46,Meat Lovers,Supreme,L,1,25,25
+822,2023-04-16,11:26,Hawaiian,Classic,S,1,13,13
+823,2023-11-22,12:21,Pepperoni,Classic,S,2,14,28
+824,2023-12-22,19:22,Pepperoni,Classic,S,3,14,42
+825,2023-11-14,20:21,Hawaiian,Classic,L,1,19,19
+826,2023-08-19,12:05,Hawaiian,Classic,L,3,19,57
+827,2023-05-28,20:49,Pepperoni,Classic,S,3,14,42
+828,2023-05-06,22:57,Hawaiian,Classic,S,2,13,26
+829,2023-03-18,18:30,Hawaiian,Classic,L,2,19,38
+830,2023-06-08,17:20,Veggie Supreme,Veggie,L,3,21,63
+831,2023-04-05,18:58,Hawaiian,Classic,M,2,16,32
+832,2023-07-13,11:31,Meat Lovers,Supreme,L,1,25,25
+833,2023-04-17,13:54,Veggie Supreme,Veggie,L,2,21,42
+834,2023-11-02,11:32,BBQ Chicken,Chicken,S,3,15,45
+835,2023-06-30,18:41,Hawaiian,Classic,L,2,19,38
+836,2023-10-23,13:44,BBQ Chicken,Chicken,L,2,22,44
+837,2023-10-10,18:48,Pepperoni,Classic,M,2,17,34
+838,2023-03-25,11:31,Veggie Supreme,Veggie,M,2,17,34
+839,2023-10-23,14:40,Meat Lovers,Supreme,M,3,20,60
+840,2023-09-03,12:56,Hawaiian,Classic,M,3,16,48
+841,2023-10-10,18:31,Pepperoni,Classic,S,2,14,28
+842,2023-01-12,14:25,Margherita,Classic,M,1,15,15
+843,2023-08-14,20:01,Margherita,Classic,L,2,18,36
+844,2023-06-08,18:28,Hawaiian,Classic,S,1,13,13
+845,2023-12-25,18:45,Meat Lovers,Supreme,S,2,16,32
+846,2023-08-04,14:57,Hawaiian,Classic,M,2,16,32
+847,2023-02-05,22:13,Veggie Supreme,Veggie,S,1,14,14
+848,2023-06-13,22:02,Veggie Supreme,Veggie,L,3,21,63
+849,2023-05-29,22:38,Meat Lovers,Supreme,M,1,20,20
+850,2023-03-28,22:31,Hawaiian,Classic,S,1,13,13
+851,2023-11-06,18:04,Veggie Supreme,Veggie,L,3,21,63
+852,2023-04-14,12:14,BBQ Chicken,Chicken,S,1,15,15
+853,2023-10-14,14:18,Meat Lovers,Supreme,M,2,20,40
+854,2023-10-15,19:19,BBQ Chicken,Chicken,S,1,15,15
+855,2023-10-12,11:30,Meat Lovers,Supreme,M,1,20,20
+856,2023-11-21,11:07,Margherita,Classic,L,3,18,54
+857,2023-02-23,21:53,Pepperoni,Classic,L,2,20,40
+858,2023-07-12,11:46,Margherita,Classic,S,2,12,24
+859,2023-12-06,21:47,BBQ Chicken,Chicken,S,3,15,45
+860,2023-07-07,13:43,Hawaiian,Classic,S,1,13,13
+861,2023-06-16,22:18,Meat Lovers,Supreme,L,1,25,25
+862,2023-06-20,14:56,Meat Lovers,Supreme,L,1,25,25
+863,2023-12-31,19:07,Hawaiian,Classic,M,2,16,32
+864,2023-08-28,13:42,Veggie Supreme,Veggie,S,3,14,42
+865,2023-08-28,14:14,Meat Lovers,Supreme,L,2,25,50
+866,2023-02-11,22:33,BBQ Chicken,Chicken,L,2,22,44
+867,2023-08-18,20:00,BBQ Chicken,Chicken,L,2,22,44
+868,2023-09-20,21:03,Margherita,Classic,M,2,15,30
+869,2023-05-20,11:36,Meat Lovers,Supreme,S,1,16,16
+870,2023-09-26,22:53,Margherita,Classic,M,3,15,45
+871,2023-11-01,18:10,Hawaiian,Classic,M,1,16,16
+872,2023-08-03,18:27,BBQ Chicken,Chicken,L,1,22,22
+873,2023-01-26,21:18,Margherita,Classic,M,2,15,30
+874,2023-02-04,17:02,Meat Lovers,Supreme,M,1,20,20
+875,2023-06-22,14:24,BBQ Chicken,Chicken,M,2,18,36
+876,2023-02-16,22:51,Pepperoni,Classic,M,3,17,51
+877,2023-08-05,22:16,Pepperoni,Classic,S,1,14,14
+878,2023-11-26,21:49,Meat Lovers,Supreme,L,1,25,25
+879,2023-01-01,14:33,Hawaiian,Classic,S,3,13,39
+880,2023-08-06,13:29,Pepperoni,Classic,S,1,14,14
+881,2023-10-18,14:18,Hawaiian,Classic,M,3,16,48
+882,2023-10-26,22:56,Pepperoni,Classic,S,3,14,42
+883,2023-02-16,20:36,Margherita,Classic,L,2,18,36
+884,2023-02-08,22:29,Meat Lovers,Supreme,L,2,25,50
+885,2023-04-18,20:17,Pepperoni,Classic,S,3,14,42
+886,2023-09-10,12:25,Pepperoni,Classic,S,2,14,28
+887,2023-03-11,22:18,Veggie Supreme,Veggie,M,3,17,51
+888,2023-09-11,17:41,Margherita,Classic,M,1,15,15
+889,2023-01-12,19:38,Margherita,Classic,M,1,15,15
+890,2023-11-28,17:42,Meat Lovers,Supreme,S,3,16,48
+891,2023-09-15,21:43,Meat Lovers,Supreme,M,3,20,60
+892,2023-05-15,20:37,Veggie Supreme,Veggie,M,1,17,17
+893,2023-12-30,12:10,Hawaiian,Classic,L,2,19,38
+894,2023-07-15,11:23,Meat Lovers,Supreme,M,3,20,60
+895,2023-05-14,17:20,BBQ Chicken,Chicken,L,2,22,44
+896,2023-06-16,20:50,Margherita,Classic,S,2,12,24
+897,2023-05-30,13:04,Pepperoni,Classic,S,3,14,42
+898,2023-11-26,18:14,Veggie Supreme,Veggie,L,3,21,63
+899,2023-12-05,21:14,BBQ Chicken,Chicken,M,3,18,54
+900,2023-10-21,19:02,Pepperoni,Classic,L,3,20,60
+901,2023-03-26,14:22,Veggie Supreme,Veggie,L,1,21,21
+902,2023-11-12,11:56,Meat Lovers,Supreme,M,1,20,20
+903,2023-10-05,21:43,Margherita,Classic,M,3,15,45
+904,2023-07-27,17:24,Pepperoni,Classic,S,1,14,14
+905,2023-07-07,14:13,Margherita,Classic,S,3,12,36
+906,2023-06-20,21:42,Margherita,Classic,M,2,15,30
+907,2023-05-21,14:17,BBQ Chicken,Chicken,L,1,22,22
+908,2023-04-02,19:31,Margherita,Classic,S,2,12,24
+909,2023-09-06,13:25,Meat Lovers,Supreme,L,2,25,50
+910,2023-09-26,14:53,Pepperoni,Classic,L,2,20,40
+911,2023-03-07,21:49,Hawaiian,Classic,L,1,19,19
+912,2023-04-24,19:18,BBQ Chicken,Chicken,L,1,22,22
+913,2023-01-26,22:44,Hawaiian,Classic,S,1,13,13
+914,2023-02-20,22:22,Meat Lovers,Supreme,L,2,25,50
+915,2023-03-17,20:59,BBQ Chicken,Chicken,S,3,15,45
+916,2023-01-28,21:48,Veggie Supreme,Veggie,M,3,17,51
+917,2023-04-08,22:12,Meat Lovers,Supreme,L,2,25,50
+918,2023-05-30,14:34,Hawaiian,Classic,S,2,13,26
+919,2023-11-24,13:21,Veggie Supreme,Veggie,M,1,17,17
+920,2023-03-06,13:22,BBQ Chicken,Chicken,L,3,22,66
+921,2023-12-18,13:17,Margherita,Classic,S,1,12,12
+922,2023-04-13,21:43,Pepperoni,Classic,L,3,20,60
+923,2023-06-17,13:49,Hawaiian,Classic,L,2,19,38
+924,2023-12-13,21:56,Veggie Supreme,Veggie,M,1,17,17
+925,2023-03-18,20:36,Meat Lovers,Supreme,S,1,16,16
+926,2023-01-28,17:57,Pepperoni,Classic,S,2,14,28
+927,2023-11-27,12:05,Veggie Supreme,Veggie,L,2,21,42
+928,2023-11-18,21:34,Margherita,Classic,L,2,18,36
+929,2023-08-29,14:44,BBQ Chicken,Chicken,M,1,18,18
+930,2023-06-02,14:42,Pepperoni,Classic,S,2,14,28
+931,2023-08-09,19:24,Meat Lovers,Supreme,L,1,25,25
+932,2023-05-09,11:33,Hawaiian,Classic,L,2,19,38
+933,2023-02-03,21:05,Veggie Supreme,Veggie,M,2,17,34
+934,2023-12-18,19:38,Pepperoni,Classic,M,2,17,34
+935,2023-09-01,20:08,Hawaiian,Classic,L,1,19,19
+936,2023-04-19,20:16,BBQ Chicken,Chicken,S,1,15,15
+937,2023-09-04,18:46,Pepperoni,Classic,S,1,14,14
+938,2023-09-17,18:30,Margherita,Classic,L,3,18,54
+939,2023-09-13,21:10,BBQ Chicken,Chicken,S,1,15,15
+940,2023-10-25,21:11,Veggie Supreme,Veggie,M,1,17,17
+941,2023-11-04,22:55,Hawaiian,Classic,L,3,19,57
+942,2023-10-23,21:22,Veggie Supreme,Veggie,M,2,17,34
+943,2023-06-28,17:30,Pepperoni,Classic,L,1,20,20
+944,2023-05-10,18:38,Hawaiian,Classic,M,3,16,48
+945,2023-03-11,13:17,BBQ Chicken,Chicken,M,1,18,18
+946,2023-08-02,19:46,Meat Lovers,Supreme,S,3,16,48
+947,2023-08-05,13:54,Meat Lovers,Supreme,S,3,16,48
+948,2023-12-24,22:18,Margherita,Classic,S,3,12,36
+949,2023-08-20,18:27,Hawaiian,Classic,L,2,19,38
+950,2023-09-30,11:06,BBQ Chicken,Chicken,M,2,18,36
+951,2023-02-05,14:17,Meat Lovers,Supreme,S,2,16,32
+952,2023-12-03,19:25,BBQ Chicken,Chicken,M,2,18,36
+953,2023-10-11,22:13,BBQ Chicken,Chicken,M,1,18,18
+954,2023-02-23,22:58,BBQ Chicken,Chicken,M,3,18,54
+955,2023-11-23,11:28,Meat Lovers,Supreme,L,3,25,75
+956,2023-09-03,13:26,Margherita,Classic,L,2,18,36
+957,2023-06-21,13:10,Pepperoni,Classic,S,1,14,14
+958,2023-06-27,21:40,BBQ Chicken,Chicken,L,1,22,22
+959,2023-08-15,19:51,Meat Lovers,Supreme,L,2,25,50
+960,2023-09-10,17:59,Hawaiian,Classic,L,2,19,38
+961,2023-02-19,12:14,Meat Lovers,Supreme,L,3,25,75
+962,2023-02-19,19:46,Veggie Supreme,Veggie,S,2,14,28
+963,2023-12-18,22:51,Margherita,Classic,S,1,12,12
+964,2023-02-03,14:13,Margherita,Classic,S,2,12,24
+965,2023-03-23,21:54,Veggie Supreme,Veggie,S,2,14,28
+966,2023-01-14,22:01,Margherita,Classic,S,2,12,24
+967,2023-03-30,21:19,Veggie Supreme,Veggie,S,1,14,14
+968,2023-01-22,14:49,Pepperoni,Classic,S,3,14,42
+969,2023-09-30,13:01,Hawaiian,Classic,S,3,13,39
+970,2023-12-16,17:04,Veggie Supreme,Veggie,L,1,21,21
+971,2023-06-14,11:41,Margherita,Classic,M,1,15,15
+972,2023-12-29,22:21,Pepperoni,Classic,L,1,20,20
+973,2023-09-08,12:06,Margherita,Classic,L,1,18,18
+974,2023-01-01,14:17,BBQ Chicken,Chicken,L,3,22,66
+975,2023-02-01,18:40,Hawaiian,Classic,M,2,16,32
+976,2023-10-17,12:23,Margherita,Classic,S,2,12,24
+977,2023-07-01,11:42,Veggie Supreme,Veggie,M,1,17,17
+978,2023-03-20,22:50,Meat Lovers,Supreme,M,2,20,40
+979,2023-11-10,13:55,Pepperoni,Classic,M,3,17,51
+980,2023-10-23,12:00,Hawaiian,Classic,M,1,16,16
+981,2023-02-21,21:20,Pepperoni,Classic,M,1,17,17
+982,2023-09-08,12:50,BBQ Chicken,Chicken,M,3,18,54
+983,2023-11-24,11:48,BBQ Chicken,Chicken,M,3,18,54
+984,2023-07-04,13:29,Veggie Supreme,Veggie,M,3,17,51
+985,2023-07-31,19:40,Pepperoni,Classic,M,1,17,17
+986,2023-01-31,12:54,Pepperoni,Classic,S,2,14,28
+987,2023-07-26,22:02,BBQ Chicken,Chicken,S,2,15,30
+988,2023-10-18,17:51,Veggie Supreme,Veggie,S,2,14,28
+989,2023-11-17,19:20,Veggie Supreme,Veggie,L,1,21,21
+990,2023-02-23,14:27,Margherita,Classic,M,3,15,45
+991,2023-09-30,20:52,Hawaiian,Classic,L,2,19,38
+992,2023-10-29,22:13,BBQ Chicken,Chicken,M,2,18,36
+993,2023-05-05,20:05,Meat Lovers,Supreme,S,1,16,16
+994,2023-08-27,22:18,Pepperoni,Classic,M,1,17,17
+995,2023-04-07,12:12,Hawaiian,Classic,L,2,19,38
+996,2023-04-07,11:54,BBQ Chicken,Chicken,S,1,15,15
+997,2023-11-13,18:32,Meat Lovers,Supreme,L,2,25,50
+998,2023-06-03,19:22,Veggie Supreme,Veggie,M,1,17,17
+999,2023-06-18,19:57,Pepperoni,Classic,L,3,20,60
+1000,2023-04-15,12:51,Meat Lovers,Supreme,L,2,25,50
